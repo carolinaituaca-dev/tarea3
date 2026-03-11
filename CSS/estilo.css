@@ -1,0 +1,133 @@
+*{
+    padding: 5px;
+}
+body{
+    background-color:orange;
+}
+.padre{
+    background-color: orangered;
+    width: auto;
+    height: auto;
+    display: grid;
+    gap: 5px;
+   grid-template-columns: repeat(3,f1);
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+   grid-template-areas: "nombre nombre nombre" 
+   "caja1 caja2 caja3"
+    "caja4 caja4 caja5 "
+    "caja4 caja4 caja6" 
+    "caja4 caja4 caja7"
+    "caja8 caja9 footer"
+    "caja8 caja10 footer";
+}
+.nombre{
+    background-color: yellow;
+    grid-area: nombre;
+}
+.caja1{
+    background-color: yellowgreen;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: yellowgreen;
+    grid-area: caja2;
+}
+.caja3{
+    background-color:yellowgreen;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja4;
+}
+.caja5{
+    background-color: yellow;
+    grid-area: caja5;
+}
+.caja6{
+    background-color: yellow;
+    grid-area: caja6;
+
+}
+.caja7{
+    background-color: yellow;
+    grid-area: caja7;
+}
+.caja8{
+    background-color: yellowgreen;
+    grid-area: caja8;
+}
+.caja9{
+    background-color: yellowgreen;
+    grid-area: caja9;
+    
+}
+.caja10{
+    background-color: yellowgreen;
+    grid-area: caja10;
+}
+.footer{
+    background-color: yellowgreen;
+    grid-area: footer;
+}
+
+.osito{
+position:relative;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+.osito{
+    position: relative;
+    top: 20px;
+}
+.cara{
+width:90px;
+height:90px;
+background:#6aa9ff;
+border-radius:50%;
+position:relative;
+}
+.oreja1,.oreja2{
+width:30px;
+height:30px;
+background:#f4a460;
+border-radius:50%;
+position:absolute;
+top:-10px;
+}
+.oreja1{
+left:135px;
+}
+.oreja2{
+right:135px;}
+.ojo1,.ojo2{
+width:10px;
+height:10px;
+background:orange;
+border-radius:50%;
+position:absolute;
+top:30px;
+}
+.ojo1{
+left:20px;
+}
+.ojo2{
+right:20px;
+}
+.nariz{
+width:25px;
+height:10px;
+background:orange;
+border-radius:50%;
+position:absolute;
+top:60px;
+left:35px;
+}
+.cuerpo{
+width:150px;
+height:100px;
+background:#6aa9ff;
+border-radius:55%;
+margin-top:2px;
+}
